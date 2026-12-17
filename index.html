@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Loan Approval System</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<!-- 🔷 NAVBAR -->
+<nav class="navbar">
+        <button onclick="showContent('home')">Home</button>
+        <button onclick="showContent('loans')">Loans</button>
+        <button onclick="showContent('services')">Services</button>
+        <button onclick="showContent('contact')">Contact</button>
+        <button onclick="showContent('about')">About Us</button>
+    </div>
+</nav>
+     <script> 
+     function showcontent(section)
+        if section ==== "home"){
+      content = "loan approval system";
+      
+        }
+     </script>
+<!-- 🔷 HERO SECTION -->
+<section class="hero">
+    <h1>AI Powered Smart Loan Approval System</h1>
+    <p>Check your eligibility instantly using AI-powered system</p>
+</section>
+
+<!-- 🔷 FORM SECTION -->
+<section class="form-section">
+    <h2>Check Loan Eligibility</h2>
+
+    <form id="loanForm">
+
+        <div class="grid">
+            <select name="Gender" required>
+                <option value="">Gender</option>
+                <option value="1">Male</option>
+                <option value="0">Female</option>
+            </select>
+
+            <select name="Married" required>
+                <option value="">Marital Status</option>
+                <option value="1">Married</option>
+                <option value="0">Single</option>
+            </select>
+
+            <select name="Dependents" required>
+                <option value="">Dependents</option>
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3+</option>
+            </select>
+
+            <select name="Education" required>
+                <option value="">Education</option>
+                <option value="1">Graduate</option>
+                <option value="0">Not Graduate</option>
+            </select>
+
+            <select name="Self_Employed" required>
+                <option value="">Employment</option>
+                <option value="1">Self Employed</option>
+                <option value="0">Salaried</option>
+            </select>
+
+            <input type="number" name="ApplicantIncome" placeholder="Applicant Income" required>
+            <input type="number" name="CoapplicantIncome" placeholder="Co-applicant Income" required>
+            <input type="number" name="LoanAmount" placeholder="Loan Amount" required>
+
+            <select name="Loan_Amount_Term" required>
+                <option value="">Loan Term</option>
+                <option value="360">360 Months</option>
+                <option value="180">180 Months</option>
+            </select>
+
+            <select name="Credit_History" required>
+                <option value="">Credit History</option>
+                <option value="1">Good</option>
+                <option value="0">Bad</option>
+            </select>
+
+            <select name="Property_Area" required>
+                <option value="">Property Area</option>
+                <option value="0">Rural</option>
+                <option value="1">Semi-Urban</option>
+                <option value="2">Urban</option>
+            </select>
+        </div>
+  
+        <button type="submit">Check Eligibility</button>
+    </form>
+
+    <!-- Loader -->
+    <div id="loader" class="loader" style="display:none;"></div>
+
+    <!-- Result -->
+    <div class="result-box">
+        <h3 id="result"></h3>
+        <p id="probability"></p>
+        <p id="explanation"></p>
+    </div>
+
+</section>
+
+<!-- 🔷 FEATURES -->
+<section class="features">
+    <h2>Why Choose Our System?</h2>
+    <div class="feature-grid">
+        <div>⚡ Instant Approval</div>
+        <div>🤖 AI-Based Decision</div>
+        <div>📊 Probability Score</div>
+        <div>🔒 Secure System</div>
+    </div>
+</section>
+
+<!-- 🔷 FOOTER -->
+<footer>
+    <p>© 2026 Loan Portal | Mini Project</p>
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
